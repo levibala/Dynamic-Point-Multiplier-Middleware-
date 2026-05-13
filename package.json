@@ -1,0 +1,13 @@
+{
+  "name": "dynamic-point-multiplier",
+  "version": "1.0.0",
+  "description": "Middleware contract that applies multipliers to base points based on issue age and criticality",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.22.0"
+  }
+}
